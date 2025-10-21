@@ -1,0 +1,39 @@
+div.top-machines h1 {
+    text-align: center;
+    font-size: 50pt;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+div.top-machines a {
+    font-size: 20pt;
+    color: black;
+    text-decoration: none;
+    margin-top: 150px;
+}
+
+div.top-machines a:hover {
+    color: blue;
+}
+
+div.presse-a-chaud img {
+    margin-top: 250px; 
+    height: 500px;
+}
+
+div.presse-a-chaud h1 {
+    margin-top: -250px;
+    margin-left: 800px;
+}
+
+div.imprimante3d img {
+    margin-top: 250px; 
+    margin-left: 1000px;
+    height: 500px;
+}
+
+
+div.imprimante3d h1 {
+    margin-top: -250px;
+    margin-left: 100px;
+    width: 700px;
+}

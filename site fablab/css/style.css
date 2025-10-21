@@ -1,0 +1,116 @@
+
+
+section.top-page {
+    background-image: url("../image/bg-top.jpg");
+    background-size: cover;
+    height: 500px;
+    margin: 0;
+}
+
+header.header-logo img {
+    margin-top: 500px;
+    margin-left: 70px;
+}
+
+header.header-logo {
+    display: flex;
+    align-items: center;
+}
+
+nav.nav-top {
+    display: flex;
+    list-style: none;
+    color: white;
+}
+
+nav.nav-top li {
+    text-decoration: none;
+    color: white;
+    outline: white;
+    align-items: start;
+    margin-top: 360px;
+    margin-left: 100px;
+    font-size: x-large;
+}
+
+a.a-machines {
+    font-size: xx-large;
+    color: black;
+    text-decoration: none;
+    margin-top: 500px;
+    margin-left: 100px;
+}
+
+a.a-machines:hover {
+    color: blue;
+}
+
+a.a-planning {
+    font-size: xx-large;
+    color: black;
+    text-decoration: none;
+    margin-top: 500px;
+    margin-left: 150px;
+}
+
+a.a-planning:hover {
+    color: blue;
+}
+
+a.a-nouveautes {
+    font-size: xx-large;
+    color: black;
+    text-decoration: none;
+    margin-top: 500px;
+    margin-left: 150px;
+}
+
+a.a-nouveautes:hover {
+    color: blue;
+}
+
+a.a-projet {
+    font-size: xx-large;
+    color: black;
+    text-decoration: none;
+    margin-top: 500px;
+    margin-left: 150px;
+}
+
+a.a-projet:hover {
+    color: blue;
+}
+
+section.middle-page {
+    background-size: cover;
+}
+
+
+div.activite h1 {
+    margin-top: 150px;
+    margin-left: 100px;
+    font-size: x-large;
+    font-size: 30pt;
+    width: 800px;
+
+}
+
+div.activite h2 {
+    margin-top: 150px;
+    margin-left: 1050px;
+    font-size: x-large;
+    font-size: 30pt;
+    width: 800px;
+}
+
+img.illu-3d {
+    margin-top: -250px;
+    margin-left: 1050px;
+    width: 500px;
+}
+
+img.illu-gravure {
+    margin-top: -350px;
+    margin-left: 200px;
+    width: 500px;
+}
